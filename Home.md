@@ -5,3 +5,5 @@
 [Johnny M Karaoke - React](https://johnnymkaraoke.netlify.app/)
 
 [Websites Johnny used to learn SAS Statistics n more](https://johnnywebsortnselect.netlify.app/)
+
+[Johnny M The Comedian - Masks Alcohol Shop Rite(not a typeo) - 5mins](https://www.youtube.com/watch?v=u6A3bh7tC-s)
