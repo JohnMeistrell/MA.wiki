@@ -2,6 +2,8 @@
 
 [John Meistrell - Introduction](https://github.com/JohnMeistrell/MA/blob/master/JohnMeistrell-Introduction.pdf)
 
+[Resume - John Meistrell SAS CCMA Thomas Edison State University](https://github.com/JohnMeistrell/MA/blob/master/MeistrellResumeSAS-CMA-TE.pdf)
+
 [Johnny M Karaoke - React](https://johnnymkaraoke.netlify.app/)
 
 [Websites Johnny used to learn SAS Statistics n more](https://johnnywebsortnselect.netlify.app/)
