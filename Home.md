@@ -6,15 +6,15 @@ His natural curiosity and life long-trail of notable event coincidences, he call
 Contact: J.MeistrellMA@gmail.com
 
 ***
-* [Introduction - Life long-trail of notable events...](https://github.com/JohnMeistrell/MA/blob/master/JohnMeistrell-Introduction.pdf)
+* [Introduction - Life long-trail of notable events... read more](https://github.com/JohnMeistrell/MA/blob/master/JohnMeistrell-Introduction.pdf)
 
-* [Resume - SAS CCMA Thomas Edison State University...](https://github.com/JohnMeistrell/MA/blob/master/MeistrellResumeSAS-CMA-TE.pdf)
+* [Resume - SAS CCMA Thomas Edison State University... read more](https://github.com/JohnMeistrell/MA/blob/master/MeistrellResumeSAS-CMA-TE.pdf)
 
-* [Johnny M Karaoke - Music Application - React - JQuery - ES6...](https://johnnymkaraoke.netlify.app/)
+* [Johnny M Karaoke - Music Application - React - JQuery - ES6... try it](https://johnnymkaraoke.netlify.app/)
 
-* [Websites to learn SAS Statistics...](https://johnnywebsortnselect.netlify.app/)
+* [Websites to learn SAS Statistics... try it](https://johnnywebsortnselect.netlify.app/)
 
-* [Johnny M The Comedian - Masks Alcohol Shop Right(not a typeo) - 5mins...](https://www.youtube.com/watch?v=u6A3bh7tC-s)
+* [Johnny M The Comedian - Masks Alcohol Shop Right(not a typeo) - 5mins... set it](https://www.youtube.com/watch?v=u6A3bh7tC-s)
 
 
 ***
