@@ -3,9 +3,7 @@
 
 His natural curiosity and life long-trail of notable event coincidences, he calls “Markers,” has led him to a reconnection with childhood interests and realization of his intense passion for Data Science, statistics, math, music, and comedy. His family and relatives share similar talents and rich history.
 
-<a onclick="return linkRedirecter(this)" target="_blank" class="ex_link" href="https://mail.google.com/a/umn.edu/#inbox/13f62a30179692eb">Web Migrations for this weekend</a>
-
-[Dr. Ken Lunde](mailto:J.MeistrellMA@gmail.com?subject=[GitHub]%20Source%20Han%20Sans)
+Contact: J.MeistrellMA@gmail.com
 
 ***
 * [Introduction - Life long-trail of notable events...](https://github.com/JohnMeistrell/MA/blob/master/JohnMeistrell-Introduction.pdf)
