@@ -14,8 +14,5 @@ His natural curiosity and life long-trail of notable event coincidences, he call
 
 * [Johnny M The Comedian - Masks Alcohol Shop Right(not a typeo) - 5mins...](https://www.youtube.com/watch?v=u6A3bh7tC-s)
 
-| Curiosity | Story | Event Markers | Rich History | 
-| ------------- | ------------- | ------------- | ------------- |
-| Construction | Construction | Construction | Construction | 
-| Construction | Construction | Construction | Construction | 
+
 ***
