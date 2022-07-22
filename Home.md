@@ -14,7 +14,7 @@ Contact: J.MeistrellMA@gmail.com
 
 * [Websites to learn SAS Statistics... try it](https://johnnywebsortnselect.netlify.app/)
 
-* [Johnny M The Comedian - Masks Alcohol Shop Right(not a typeo) - 5mins... set it](https://www.youtube.com/watch?v=u6A3bh7tC-s)
+* [Johnny M The Comedian - Masks Alcohol Shop Right(not a typeo) - 5mins... see him](https://www.youtube.com/watch?v=u6A3bh7tC-s)
 
 
 ***
