@@ -6,7 +6,7 @@ His natural curiosity and life long-trail of notable event coincidences, he call
 Contact: J.MeistrellMA@gmail.com
 
 ***
-* [Introduction - Life long-trail of notable events... read more](https://github.com/JohnMeistrell/MA/blob/master/JohnMeistrell-Introduction.pdf)
+* [Introduction - Life long-trail of notable events... read more](https://github.com/JohnMeistrell/MA/blob/master/John%20Meistrell%20-%20%20Introduction%20-%20His%20life%2C%20natural%20curiosity%20and%20intense%20passion%20for%20Data%20Science%2C%20statistics%2C%20math%2C%20music%2C%20and%20comedy.pdf)
 
 * [Resume - SAS CCMA Thomas Edison State University... read more](https://github.com/JohnMeistrell/MA/blob/master/MeistrellResumeSAS-CMA-TE.pdf)
 
