@@ -6,7 +6,7 @@ His natural curiosity and lifelong trail of notable event coincidences, he calls
 Contact: J.MeistrellMA@gmail.com
 
 ***
-* [Introduction - Life long-trail of notable events... read more](https://github.com/JohnMeistrell/MA/blob/master/John%20Meistrell%20-%20%20Introduction%20-%20His%20life%2C%20natural%20curiosity%20and%20intense%20passion%20for%20Data%20Science%2C%20statistics%2C%20math%2C%20music%2C%20and%20comedy.pdf)
+* [Introduction/Bio - Life long-trail of notable events... read more](https://github.com/JohnMeistrell/MA/blob/master/John%20Meistrell%20-%20%20Introduction%20-%20His%20life%2C%20natural%20curiosity%20and%20intense%20passion%20for%20Data%20Science%2C%20statistics%2C%20math%2C%20music%2C%20and%20comedy.pdf)
 
   * [Bill and Bob Meistrell](https://www.google.com/imgres?imgurl=https://media-cdn.tripadvisor.com/media/photo-s/0d/b3/9d/8f/bill-and-bob-meistrell.jpg&imgrefurl=https://www.tripadvisor.com/LocationPhotoDirectLink-g32954-d495167-i229875091-Captain_Kidds_Fish_Market_Restaurant-Redondo_Beach_California.html&tbnid=Z1JNxpDvSYjy8M&vet=1&docid=UGQacqiqQiuhlM&w=550&h=413&itg=1&source=sh/x/im)
   * [Brotherhood of St Sebastian](https://en.wikipedia.org/wiki/Saint_Sebastian)
@@ -19,7 +19,7 @@ Contact: J.MeistrellMA@gmail.com
 
 * [Websites to learn SAS Statistics... try it](https://johnnywebsortnselect.netlify.app/)
 
-* [Johnny M The Comedian - Masks Alcohol Shop Right(not a typeo) - 5mins... see him](https://www.youtube.com/watch?v=u6A3bh7tC-s)
+* [Johnny M The Comedian - LBI Funny Guy - Masks Alcohol Shop Right(not a typeo) - 5mins... see him](https://www.youtube.com/watch?v=u6A3bh7tC-s)
 
 
 ***
