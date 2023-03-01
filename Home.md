@@ -26,6 +26,8 @@ Contact: J.MeistrellMA@gmail.com
 
 * [Johnny M Karaoke - Music Application - React - jQuery - ES6... try it](https://johnnymkaraoke.netlify.app/)
 
+* Traffic Light Prediction App - Android.
+
 * [Websites to learn SAS Statistics... try it](https://johnnywebsortnselect.netlify.app/)
 
 * [Johnny M The Comedian - LBI Funny Guy - Masks Alcohol Shop Right(not a type-o) - 5mins... see him](https://www.youtube.com/watch?v=u6A3bh7tC-s)
