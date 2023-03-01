@@ -1,25 +1,35 @@
 # John Meistrell 
 ### Natural curiosity and intense passion for Data Science, statistics, math, music, and comedy.
 
-His natural curiosity and life long-trail of notable event coincidences, he calls “Markers,” has led him to a reconnection with childhood interests and realization of his intense passion for Data Science, statistics, math, music, and comedy. His family and relatives share similar talents and rich history.
+His natural curiosity and lifelong trail of notable event coincidences, he calls “Markers,” has led him to a reconnection with childhood interests and realization of his intense passion for Data Science, statistics, math, music, and comedy. His family and relatives share similar talents and rich history.
 
 Contact: J.MeistrellMA@gmail.com
 
 ***
-* [Introduction - Life long-trail of notable events... read more](https://github.com/JohnMeistrell/MA/blob/master/John%20Meistrell%20-%20%20Introduction%20-%20His%20life%2C%20natural%20curiosity%20and%20intense%20passion%20for%20Data%20Science%2C%20statistics%2C%20math%2C%20music%2C%20and%20comedy.pdf)
+* [Introduction/Bio - Life long-trail of notable events... read more] (https://github.com/JohnMeistrell/MA/blob/master/John%20Meistrell%20-%20%20Introduction%20-%20His%20life%2C%20natural%20curiosity%20and%20intense%20passion%20for%20Data%20Science%2C%20statistics%2C%20math%2C%20music%2C%20and%20comedy.pdf)
 
-  * [Bill and Bob Meistrell](https://www.google.com/imgres?imgurl=https://media-cdn.tripadvisor.com/media/photo-s/0d/b3/9d/8f/bill-and-bob-meistrell.jpg&imgrefurl=https://www.tripadvisor.com/LocationPhotoDirectLink-g32954-d495167-i229875091-Captain_Kidds_Fish_Market_Restaurant-Redondo_Beach_California.html&tbnid=Z1JNxpDvSYjy8M&vet=1&docid=UGQacqiqQiuhlM&w=550&h=413&itg=1&source=sh/x/im)
-  * [Brotherhood of St Sebastian](https://en.wikipedia.org/wiki/Saint_Sebastian)
-  * [Guido van Rossum](https://gvanrossum.github.io/bio.html)
-  * [Power of Python](https://books.google.com/books/about/The_Power_of_Python.html?id=vilmDwAAQBAJ)
+  * [Bill and Bob Meistrell] (https://www.google.com/imgres?imgurl=https://media-cdn.tripadvisor.com/media/photo-s/0d/b3/9d/8f/bill-and-bob-meistrell.jpg&imgrefurl=https://www.tripadvisor.com/LocationPhotoDirectLink-g32954-d495167-i229875091-Captain_Kidds_Fish_Market_Restaurant-Redondo_Beach_California.html&tbnid=Z1JNxpDvSYjy8M&vet=1&docid=UGQacqiqQiuhlM&w=550&h=413&itg=1&source=sh/x/im)
+  * [Brotherhood of St Sebastian] (https://en.wikipedia.org/wiki/Saint_Sebastian)
+  * [Guido van Rossum] (https://gvanrossum.github.io/bio.html)
+  * [Power of Python] (https://books.google.com/books/about/The_Power_of_Python.html?id=vilmDwAAQBAJ)
 
-* [Resume - SAS CCMA Thomas Edison State University... read more](https://github.com/JohnMeistrell/MA/blob/master/MeistrellResumeSAS-CMA-TE.pdf)
+* [Resume - SAS CCMA Thomas Edison State University... read more] (https://github.com/JohnMeistrell/MA/blob/master/MeistrellResumeSAS-CMA-TE.pdf)
 
-* [Johnny M Karaoke - Music Application - React - JQuery - ES6... try it](https://johnnymkaraoke.netlify.app/)
+  * SAS, Statistics, Web, Problem solving, and Very Creative.
+  * Exercised wide range of real-life statistical scenarios in SAS OnDemand and analyzed outputs and reports for a true understanding of same.
+  * SAS CCMA Thomas Edison State University GPA 4.0
+  * Certified Clinical Medical Assistant (CCMA) 
 
-* [Websites to learn SAS Statistics... try it](https://johnnywebsortnselect.netlify.app/)
+  * My IQ ranges: 112-127, Intellectual/Cognitive 112, Nonverbal reasoning 127, General Ability Index 120.
 
-* [Johnny M The Comedian - Masks Alcohol Shop Right(not a typeo) - 5mins... see him](https://www.youtube.com/watch?v=u6A3bh7tC-s)
+  * Understand the why's and then the technical how's.
 
+* [Johnny M Karaoke - Music Application - React - jQuery - ES6... try it] (https://johnnymkaraoke.netlify.app/)
+
+* Traffic Light Prediction App - Android.
+
+* [Websites to learn SAS Statistics... try it] (https://johnnywebsortnselect.netlify.app/)
+
+* [Johnny M The Comedian - LBI Funny Guy - Masks Alcohol Shop Right (not a type-o) - 5mins... see him] (https://www.youtube.com/watch?v=u6A3bh7tC-s)
 
 ***
