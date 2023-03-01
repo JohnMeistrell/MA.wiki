@@ -14,7 +14,7 @@ Contact: J.MeistrellMA@gmail.com
   * [Power of Python](https://books.google.com/books/about/The_Power_of_Python.html?id=vilmDwAAQBAJ)
 
 * [Resume - SAS CCMA Thomas Edison State University... read more](https://github.com/JohnMeistrell/MA/blob/master/MeistrellResumeSAS-CMA-TE.pdf)
-  * SAS CCMA Thomas Edison State University GPA 4.0
+  * Thomas Edison State University - Data Science - GPA 4.0
   * Certified Clinical Medical Assistant (CCMA).
 
   * SAS, Statistics, Web, Problem solving, and Very Creative.
