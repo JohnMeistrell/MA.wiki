@@ -15,14 +15,14 @@ Contact: J.MeistrellMA@gmail.com
 
 * [Resume - SAS CCMA Thomas Edison State University... read more](https://github.com/JohnMeistrell/MA/blob/master/MeistrellResumeSAS-CMA-TE.pdf)
 
-  * SAS, Statistics, Web, Problem solving, and Very Creative.
-  * Exercised wide range of real-life statistical scenarios in SAS OnDemand and analyzed outputs and reports for a true understanding of same.
   * SAS CCMA Thomas Edison State University GPA 4.0
   * Certified Clinical Medical Assistant (CCMA) 
 
-  * My IQ ranges: 112-127, Intellectual/Cognitive 112, Nonverbal reasoning 127, General Ability Index 120.
+  * SAS, Statistics, Web, Problem solving, and Very Creative.
+  * Exercised wide range of real-life statistical scenarios in SAS OnDemand and analyzed outputs and reports for a true understanding of same.
 
   * Understand the why's and then the technical how's.
+  * My IQ ranges: 112-127, Intellectual/Cognitive 112, Nonverbal reasoning 127, General Ability Index 120.
 
 * [Johnny M Karaoke - Music Application - React - jQuery - ES6... try it](https://johnnymkaraoke.netlify.app/)
 
@@ -30,7 +30,7 @@ Contact: J.MeistrellMA@gmail.com
 
 * [Websites to learn SAS Statistics... try it](https://johnnywebsortnselect.netlify.app/)
 
-* [Johnny M The Comedian - LBI Funny Guy - Masks Alcohol Shop Right(not a type-o) - 5mins... see him](https://www.youtube.com/watch?v=u6A3bh7tC-s)
+* [Purple Bus Driver Comedian - LBI Funny Guy - Masks Alcohol Shop Right(not a type-o) - 5mins... see him](https://www.youtube.com/watch?v=u6A3bh7tC-s)
 
 
 ***
