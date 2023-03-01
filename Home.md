@@ -14,13 +14,10 @@ Contact: J.MeistrellMA@gmail.com
   * [Power of Python](https://books.google.com/books/about/The_Power_of_Python.html?id=vilmDwAAQBAJ)
 
 * [Resume - SAS CCMA Thomas Edison State University... read more](https://github.com/JohnMeistrell/MA/blob/master/MeistrellResumeSAS-CMA-TE.pdf)
-
   * SAS CCMA Thomas Edison State University GPA 4.0
   * Certified Clinical Medical Assistant (CCMA) 
-
   * SAS, Statistics, Web, Problem solving, and Very Creative.
   * Exercised wide range of real-life statistical scenarios in SAS OnDemand and analyzed outputs and reports for a true understanding of same.
-
   * Understand the why's and then the technical how's.
   * My IQ ranges: 112-127, Intellectual/Cognitive 112, Nonverbal reasoning 127, General Ability Index 120.
 
@@ -31,9 +28,7 @@ Contact: J.MeistrellMA@gmail.com
 * [Websites to learn SAS Statistics... try it](https://johnnywebsortnselect.netlify.app/)
 
 * [Purple Bus Driver Comedian - Johnny M - LBI Funny Guy - You Tube Channel...](https://www.youtube.com/@purplebusdrivercomedian7647)
-
-* [Masks, Alcohol, and Shop Right (not a type-o) - 5mins... see him](https://www.youtube.com/watch?v=u6A3bh7tC-s)
-
-* [Valentine's Day, Diapers, and Dollar Store - 3mins... LOL](https://www.youtube.com/watch?v=TNRk7ICQJ4M&t=9s)
+  * [Masks, Alcohol, and Shop Right (not a type-o) - 5mins... See him](https://www.youtube.com/watch?v=u6A3bh7tC-s)
+  * [Valentine's Day, Diapers, and Dollar Store - LOL - 3mins... See him](https://www.youtube.com/watch?v=TNRk7ICQJ4M&t=9s)
 
 ***
