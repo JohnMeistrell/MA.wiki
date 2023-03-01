@@ -15,10 +15,13 @@ Contact: J.MeistrellMA@gmail.com
 
 * [Resume - SAS CCMA Thomas Edison State University... read more](https://github.com/JohnMeistrell/MA/blob/master/MeistrellResumeSAS-CMA-TE.pdf)
   * SAS CCMA Thomas Edison State University GPA 4.0
-  * Certified Clinical Medical Assistant (CCMA) 
+  * Certified Clinical Medical Assistant (CCMA).
+
   * SAS, Statistics, Web, Problem solving, and Very Creative.
   * Exercised wide range of real-life statistical scenarios in SAS OnDemand and analyzed outputs and reports for a true understanding of same.
+
   * Understand the why's and then the technical how's.
+
   * My IQ ranges: 112-127, Intellectual/Cognitive 112, Nonverbal reasoning 127, General Ability Index 120.
 
 * [Johnny M Karaoke - Music Application - React - jQuery - ES6... try it](https://johnnymkaraoke.netlify.app/)
