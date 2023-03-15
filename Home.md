@@ -13,6 +13,8 @@ Contact: J.MeistrellMA@gmail.com
   * [Guido van Rossum](https://gvanrossum.github.io/bio.html)
   * [Power of Python](https://books.google.com/books/about/The_Power_of_Python.html?id=vilmDwAAQBAJ)
 
+* [Cover Letter... read more](https://github.com/JohnMeistrell/MA/blob/master/MeistrellCoverLetterandResume.pdf)
+
 * [Resume - SAS CCMA Thomas Edison State University... read more](https://github.com/JohnMeistrell/MA/blob/master/MeistrellResumeSAS-CMA-TE.pdf)
   * Thomas Edison State University - Data Science - GPA 4.0
   * Certified Clinical Medical Assistant (CCMA).
