@@ -21,6 +21,6 @@ Contact: J.MeistrellMA@gmail.com
 
 * [Purple Bus Driver Comedian - Johnny M - LBI Funny Guy - You Tube Channel...](https://www.youtube.com/@purplebusdrivercomedian7647)
   
-[[More details|Page 2 More details]]
+Page 2 - More details: [[More details|Page 2 More details]]
 
 ***
