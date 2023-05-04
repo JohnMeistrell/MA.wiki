@@ -1,2 +1,1 @@
-[[Page2|Page2]]
-# hi
+[[Page2|Page2]] # More detail
