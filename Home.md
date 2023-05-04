@@ -13,22 +13,14 @@ Contact: J.MeistrellMA@gmail.com
 * [Resume - SAS CCMA Thomas Edison State University... read more](https://github.com/JohnMeistrell/MA/blob/master/MeistrellResumeSAS-CMA-TE.pdf)
   * Thomas Edison State University - Data Science - GPA 4.0
   
-  * Understand the why's and then the technical how's.
+  * Learned the whys first.
 
-  * My IQ ranges: 112-127, Intellectual/Cognitive 112, Nonverbal reasoning 127, General Ability Index 120.
+  * Concepts/Cognitive ability IQ 127 (WAIS – IV Scale as of 2022)
 
 * [Johnny M Karaoke - Music Application - React - jQuery - ES6... try it](https://johnnymkaraoke.netlify.app/)
-
-* Traffic Light Prediction App - Android.
-
-* [Websites to learn SAS Statistics... try it](https://johnnywebsortnselect.netlify.app/)
 
 * [Purple Bus Driver Comedian - Johnny M - LBI Funny Guy - You Tube Channel...](https://www.youtube.com/@purplebusdrivercomedian7647)
   * [Masks, Alcohol, and Shop Right (not a type-o) - 5mins... See him](https://www.youtube.com/watch?v=u6A3bh7tC-s)
   * [Valentine's Day, Diapers, and Dollar Store - LOL - 3mins... See him](https://www.youtube.com/watch?v=TNRk7ICQJ4M&t=9s)
-
-* NJ Audubon World Series Fund Raiser 2023 - Help conserve and educate - Please [read...](https://github.com/JohnMeistrell/MA/blob/master/Audubon_World_Series_FundRaiser_2023_Donations_5dollars_10dollars_Help_Conserve_Educate.pdf)
-and [donate $5 %10...](https://worldseriesofbirding.org/MeistrellKristen64#.ZB9On7LMLIV)
-  * To my daughter Kristen, Thank you for your many hours and years of dedication to the environment.
 
 ***
