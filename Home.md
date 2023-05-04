@@ -20,7 +20,7 @@ Contact: J.MeistrellMA@gmail.com
 * [Johnny M Karaoke - Music Application - React - jQuery - ES6... try it](https://johnnymkaraoke.netlify.app/)
 
 * [Purple Bus Driver Comedian - Johnny M - LBI Funny Guy - You Tube Channel...](https://www.youtube.com/@purplebusdrivercomedian7647)
-  * [Masks, Alcohol, and Shop Right (not a type-o) - 5mins... See him](https://www.youtube.com/watch?v=u6A3bh7tC-s)
-  * [Valentine's Day, Diapers, and Dollar Store - LOL - 3mins... See him](https://www.youtube.com/watch?v=TNRk7ICQJ4M&t=9s)
+  
+[[More details|Page 2 More details]]
 
 ***
