@@ -1,8 +1,6 @@
 # John Meistrell 
 ### Natural curiosity and intense passion for Data Science, statistics, math, music, and comedy.
 
-His natural curiosity and lifelong trail of notable event coincidences, he calls “Markers,” has led him to a reconnection with childhood interests and realization of his intense passion for Data Science, statistics, math, music, and comedy. His family and relatives share similar talents and rich history.
-
 Contact: J.MeistrellMA@gmail.com
 
 ***
