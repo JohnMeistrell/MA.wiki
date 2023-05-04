@@ -8,6 +8,8 @@ Contact: J.MeistrellMA@gmail.com
 
   * John shares the same natural curiosity and enthusiasm for science and understanding as Alan Alda.
 
+  * John shared similar childhood obstacles and frustrations as the creator of Python language Guido van Rossum.
+
 * [Resume - SAS CCMA Thomas Edison State University... read more](https://github.com/JohnMeistrell/MA/blob/master/MeistrellResumeSAS-CMA-TE.pdf)
   * Thomas Edison State University - Data Science - GPA 4.0
   * Certified Clinical Medical Assistant (CCMA).
