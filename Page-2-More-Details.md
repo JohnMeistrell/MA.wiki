@@ -6,7 +6,7 @@ His natural curiosity and lifelong trail of notable event coincidences, he calls
 Contact: J.MeistrellMA@gmail.com
 
 ***
-Page 1 - Home Page 2 : [[Home|Page 1 Home]]
+Page 1 - Home Page 2 : [[Home|Home]]
 
 * [Introduction/Bio - Life long-trail of notable events (Good one page read)...](https://github.com/JohnMeistrell/MA/blob/master/John%20Meistrell%20-%20%20Introduction%20-%20His%20life%2C%20natural%20curiosity%20and%20intense%20passion%20for%20Data%20Science%2C%20statistics%2C%20math%2C%20music%2C%20and%20comedy.pdf)
 
@@ -42,5 +42,5 @@ Page 1 - Home Page 2 : [[Home|Page 1 Home]]
 and [donate $5 %10...](https://worldseriesofbirding.org/MeistrellKristen64#.ZB9On7LMLIV)
   * To my daughter Kristen, Thank you for your many hours and years of dedication to the environment.
 
-Page 1 - Home Page 2 : [[Home|Page 1 Home]]
+Page 1 - Home Page 2 : [[Home|Home]]
 ***
