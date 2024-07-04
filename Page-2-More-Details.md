@@ -40,9 +40,7 @@ Go to Page 1 - [[Home|Home]]
   * [Masks, Alcohol, and Shop Right (not a type-o) - 5mins... See him](https://www.youtube.com/watch?v=u6A3bh7tC-s)
   * [Valentine's Day, Diapers, and Dollar Store - LOL - 3mins... See him](https://www.youtube.com/watch?v=TNRk7ICQJ4M&t=9s)
 
-* NJ Audubon World Series Fund Raiser 2023 - Help conserve and educate - Please [read...](https://github.com/JohnMeistrell/MA/blob/master/Audubon_World_Series_FundRaiser_2023_Donations_5dollars_10dollars_Help_Conserve_Educate.pdf)
-and [donate $5 %10...](https://worldseriesofbirding.org/MeistrellKristen64#.ZB9On7LMLIV)
-  * To my daughter Kristen, Thank you for your many hours and years of dedication to the environment.
+* My daughter on TV NJ PBS - Keeping the Pinelands (Environmental Leadership) - See her [...](https://www.njpbs.org/programs/nj-pbs-specials/keeping-the-pinelands-4xj8sg/)
 
 Go to Page 1 - [[Home|Home]]
 ***
