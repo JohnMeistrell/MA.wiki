@@ -40,7 +40,7 @@ Go to Page 1 - [[Home|Home]]
   * [Masks, Alcohol, and Shop Right (not a type-o) - 5mins... See him](https://www.youtube.com/watch?v=u6A3bh7tC-s)
   * [Valentine's Day, Diapers, and Dollar Store - LOL - 3mins... See him](https://www.youtube.com/watch?v=TNRk7ICQJ4M&t=9s)
 
-* My daughter on TV NJ PBS - Keeping the Pinelands (Environmental Leadership) - See her [...](https://www.njpbs.org/programs/nj-pbs-specials/keeping-the-pinelands-4xj8sg/)
+* [My daughter on TV NJ PBS - Keeping the Pinelands (Environmental Leadership) - Watch ...](https://www.njpbs.org/programs/nj-pbs-specials/keeping-the-pinelands-4xj8sg/)
 
 Go to Page 1 - [[Home|Home]]
 ***
